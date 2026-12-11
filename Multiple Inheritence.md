@@ -23,7 +23,31 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 6. **Output**
    - Display the results of the three operations.
 
-## 💻 Program 
-Add code here
+## 💻 Program
+~~~
+class Calculation1:
+    def Summation(self, a, b):
+        return a + b
+
+class Calculation2:
+    def Subtraction(self, a, b):
+        return a - b
+
+class Derived(Calculation1, Calculation2):
+    def Division(self, a, b):
+        return a / b
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+obj = Derived()
+print("Sum =", obj.Summation(a, b))
+print("Difference =", obj.Subtraction(a, b))
+if b != 0:
+    print("Division =", obj.Division(a, b))
+else:
+    print("Division is not possible (division by zero)")
+~~~
 ## Output Example
+<img width="462" height="367" alt="Screenshot 2026-12-11 083855" src="https://github.com/user-attachments/assets/40088947-bcd1-408c-ad76-62306826b2bc" />
 
